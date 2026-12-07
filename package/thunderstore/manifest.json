@@ -1,0 +1,9 @@
+{
+  "name": "CoverRays",
+  "version_number": "0.1.0",
+  "website_url": "https://github.com/rkmax/valheim-cover-rays",
+  "description": "Aim at a fermenter, bed, fire or crafting station, press a key, and see which cover checks the game makes and which one fails.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2351"
+  ]
+}
